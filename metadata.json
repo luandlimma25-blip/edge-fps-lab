@@ -1,0 +1,6 @@
+{
+  "name": "Edge FPS Lab",
+  "description": "Laboratório nativo Android de diagnóstico de hardware, monitoramento de FPS em tempo real, benchmarks OpenGL ES 3.0 / Vulkan, experimentos de interpolação via MediaProjection e análise de compatibilidade com Shizuku.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,37 @@
+<resources>
+    <string name="app_name">Edge FPS Lab</string>
+    <string name="brand_wordmark">EDGE FPS LAB</string>
+    <string name="brand_subtitle">Diagnóstico Gráfico &amp; Telemetria de GPU</string>
+
+    <!-- Navigation -->
+    <string name="nav_dashboard">Painel</string>
+    <string name="nav_fps">FPS</string>
+    <string name="nav_benchmarks">Testes</string>
+    <string name="nav_interpolation">Interp.</string>
+    <string name="nav_lab">Shizuku</string>
+
+    <!-- Common Actions -->
+    <string name="action_refresh">Atualizar</string>
+    <string name="action_export_report">Exportar relatório</string>
+    <string name="action_copy">Copiar</string>
+    <string name="action_delete">Excluir</string>
+    <string name="action_clear_all">Limpar histórico</string>
+    <string name="action_start">Iniciar</string>
+    <string name="action_stop">Parar</string>
+    <string name="action_save_session">Salvar sessão</string>
+
+    <!-- Notification for MediaProjection Foreground Service -->
+    <string name="projection_channel_name">Captura Experimental de Tela</string>
+    <string name="projection_channel_desc">Indicador ativo enquanto a leitura de quadros via MediaProjection estiver em execução.</string>
+    <string name="projection_notif_title">EDGE FPS LAB — Captura ativa</string>
+    <string name="projection_notif_text">Medindo cadência de quadros e latência de processamento experimental.</string>
+    <string name="projection_notif_stop">Encerrar</string>
+
+    <!-- Content descriptions -->
+    <string name="cd_hero_banner">Ilustração de telemetria gráfica do Edge FPS Lab</string>
+    <string name="cd_export_report">Exportar relatório técnico completo</string>
+    <string name="cd_refresh_diagnostics">Atualizar leitura real de hardware</string>
+    <string name="cd_delete_record">Excluir registro de teste</string>
+    <string name="cd_copy_command">Copiar comando de diagnóstico somente leitura</string>
+    <string name="cd_open_shizuku">Abrir aplicativo Shizuku</string>
+</resources>
